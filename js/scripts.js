@@ -1,0 +1,1 @@
+console.log('Shoe site with image loaded');
